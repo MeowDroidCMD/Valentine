@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Langga ❤️</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/src/styles.css">
+</head>
+<body>
+
+<canvas id="petalCanvas"></canvas>
+
+<header class="hero">
+  <h1>Happy Valentine’s Day, My Langga ❤️</h1>
+  <p class="subtitle">
+    Three years of choosing each other. Three years of growing,
+    healing, and loving beyond fear.
+  </p>
+
+  <svg class="rose" viewBox="0 0 200 200">
+    <path d="M100 180 C40 140 60 60 100 100 C140 60 160 140 100 180Z"/>
+  </svg>
+
+  <div class="music-controls">
+    <button id="toggleMusic">Play</button>
+    <input type="range" id="volumeControl" min="0" max="1" step="0.01" />
+  </div>
+</header>
+
+<section class="section reveal">
+  <h2>Our Story</h2>
+  <p>
+    We weren’t perfect, Langga. We struggled. We misunderstood.
+    We went silent when emotions felt heavy.
+    But we stayed.
+    And staying turned into building.
+    And building turned into something unbreakable.
+    Three years later, I don’t just love you —
+    I respect the woman who fought beside me.
+  </p>
+</section>
+
+<section class="section reveal">
+  <h2>Reasons I Love You</h2>
+  <ul class="reasons">
+    <li>You stay even when it’s hard.</li>
+    <li>Your loyalty is rare.</li>
+    <li>You challenge me to grow.</li>
+    <li>Your silence speaks comfort.</li>
+    <li>You forgive deeply.</li>
+    <li>You believe in us.</li>
+    <li>Your laugh heals me.</li>
+    <li>You feel like home.</li>
+    <li>You never give up easily.</li>
+    <li>You choose me.</li>
+  </ul>
+</section>
+
+<section class="section reveal">
+  <h2>Memories</h2>
+  <div class="gallery"></div>
+</section>
+
+<section class="section reveal">
+  <h2>Love Letter</h2>
+  <div class="letter">
+    Langga,
+    I promise to never love you lazily.
+    I promise to grow so our love keeps growing.
+    I promise to protect what we built.
+    Not just today. Not just when it’s easy.
+    But especially when it’s difficult.
+    You are not temporary in my life.
+    You are chosen.
+  </div>
+</section>
+
+<section class="section">
+  <h2>Countdown to Our Next Chapter</h2>
+  <div id="countdown"></div>
+</section>
+
+<button id="surpriseBtn">Click me, Langga 💌</button>
+<div id="surpriseMessage"></div>
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
